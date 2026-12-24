@@ -11,7 +11,8 @@ xcuserdata/
 *.mobileprovision
 *.pem
 
-# Local design exports. The app includes its own vector assets.
+# Local design exports and previous artwork bundles.
+/Resources/Brand/Exports/
 Branding/*.zip
 Branding/*Preview*.png
 Branding/Narr8-Logos/Preview.png

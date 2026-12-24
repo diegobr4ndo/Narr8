@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="Branding/Narr8-Logos/SVG/Narr8-N-White.svg">
-    <img src="Branding/Narr8-Logos/SVG/Narr8-N-Black.svg" width="112" alt="Narr8 waveform logo">
+    <source media="(prefers-color-scheme: dark)" srcset="Resources/Brand/Narr8-N-White.svg">
+    <img src="Resources/Brand/Narr8-N-Black.svg" width="112" alt="Narr8 waveform logo">
   </picture>
 </p>
 
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/player.png" width="402" alt="Floating player with Automatic mode, highlighting, pause, speed, and a seek bar with total duration">
+  <img src="docs/assets/readme/player.png" width="402" alt="Floating player with Automatic mode, highlighting, pause, speed, and a seek bar with total duration">
 </p>
 
 ## Download
@@ -50,7 +50,7 @@ You'll need a Mac with **Apple Silicon** and **macOS 14 Sonoma or later**. Narr8
 Paste a paragraph into **Reader** and click **Read aloud**. You can try this before granting any screen permissions.
 
 <p align="center">
-  <img src="docs/reader.png" width="760" alt="Reader highlighting the word dolphins in a sample passage about a ferry crossing">
+  <img src="docs/assets/readme/reader.png" width="760" alt="Reader highlighting the word dolphins in a sample passage about a ferry crossing">
 </p>
 
 To listen from another app, press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> and hover over the player. Open the dropdown beside **Auto** or **Selected**.
@@ -67,8 +67,8 @@ Return to the window you want to hear and press <kbd>⌥</kbd> <kbd>⌘</kbd> <k
 ### A player that stays out of the way
 
 <p align="center">
-  <img src="docs/compact.png" width="76" alt="Collapsed player">&nbsp;&nbsp;
-  <img src="docs/player-selected.png" width="402" alt="Expanded player in Selected Text mode">
+  <img src="docs/assets/readme/player-compact.png" width="76" alt="Collapsed player">&nbsp;&nbsp;
+  <img src="docs/assets/readme/player-selected.png" width="402" alt="Expanded player in Selected Text mode">
 </p>
 
 - **Move it.** Drag the waveform wherever you want. Hover to expand the controls.
@@ -78,7 +78,7 @@ Return to the window you want to hear and press <kbd>⌥</kbd> <kbd>⌘</kbd> <k
 - **Change the shortcuts.** Open **Settings → General** to customize both shortcuts or turn off automatic collapse.
 
 <p align="center">
-  <img src="docs/rendering-multi.png" width="402" alt="An audio recording rendering the second of three sections"><br>
+  <img src="docs/assets/readme/player-rendering.png" width="402" alt="An audio recording rendering the second of three sections"><br>
   <sub>The moving bar shows preparation progress. Playback starts once the whole reading is ready.</sub>
 </p>
 
@@ -88,8 +88,8 @@ Start with a voice installed on your Mac. To hear a different one, choose **Voic
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/voices-dark.png">
-    <img src="docs/voices.png" width="760" alt="Voice picker with a searchable sample catalog and a preview button">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/voices-dark.png">
+    <img src="docs/assets/readme/voices.png" width="760" alt="Voice picker with a searchable sample catalog and a preview button">
   </picture>
 </p>
 
@@ -110,10 +110,10 @@ See listening time, words read, pace, and streaks for the last week, month, or a
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/dark-mode.png">
-    <img src="docs/insights.png" width="760" alt="Insights dashboard with listening time, words per minute, provider totals, and a daily activity calendar">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/insights-dark.png">
+    <img src="docs/assets/readme/insights.png" width="760" alt="Insights dashboard with listening time, words per minute, provider totals, and a daily activity calendar">
   </picture><br>
-  <sub>Screenshots use sample text, voices, and listening history. <a href="docs/insights.png">Light</a> · <a href="docs/dark-mode.png">Dark</a></sub>
+  <sub>Screenshots use sample text, voices, and listening history. <a href="docs/assets/readme/insights.png">Light</a> · <a href="docs/assets/readme/insights-dark.png">Dark</a></sub>
 </p>
 
 ## Privacy
@@ -123,7 +123,7 @@ For on-device reading, choose **macOS** in Voices and **On Mac** in Connections 
 **Cloud services receive text when you start a reading.** A cloud Focus provider receives recognized lines from the window. A cloud voice receives the passage to speak. There is no extra confirmation before sending. Use **Selected Text** to limit the passage or **Reader** to paste it yourself.
 
 <p align="center">
-  <img src="docs/permissions.png" width="720" alt="Settings showing separate green checks for Accessibility and Screen Recording">
+  <img src="docs/assets/readme/permissions.png" width="720" alt="Settings showing separate green checks for Accessibility and Screen Recording">
 </p>
 
 Green checks show the permissions macOS has granted. You can review them under **Settings → Permissions &amp; privacy**.
@@ -141,7 +141,7 @@ cd Narr8
 open dist/Narr8.app
 ```
 
-See [Contributing](CONTRIBUTING.md) for testing, signing, and the project layout.
+[Project layout](CONTRIBUTING.md#find-your-way-around) · [Build and test](CONTRIBUTING.md#build-and-test) · [Signing](CONTRIBUTING.md#signing) · [Brand assets](Resources/Brand)
 
 ## License
 

@@ -33,7 +33,7 @@ Use **Connections → Voice APIs** to save a speech key. External speech service
 ## Article detection in Automatic mode
 
 <p align="center">
-  <img src="connections.png" width="720" alt="Connections showing On Mac, ChatGPT and Claude options for identifying the main passage">
+  <img src="assets/readme/connections.png" width="720" alt="Connections showing On Mac, ChatGPT and Claude options for identifying the main passage">
 </p>
 
 **Connections → Focus → On Mac** uses the layout and density of recognized text to find the article, keep its heading and skip surrounding controls. This is the default, including when ChatGPT Sound is the voice. Automatic mode reads the active window even if text is highlighted. For unusual layouts or a specific sentence, switch to **Selected Text**.
